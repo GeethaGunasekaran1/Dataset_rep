@@ -1,0 +1,11 @@
+order_id,product,category,quantity,unit_price
+2001,Pen,Stationery,10,5
+2002,Notebook,Stationery,5,40
+2003,Mouse,Electronics,2,450
+2004,Keyboard,Electronics,1,700
+2005,Bottle,Home,3,150
+2006,Pen,Stationery,20,5
+2007,Headphones,Electronics,2,800
+2008,Mug,Home,4,120
+2009,Notebook,Stationery,3,40
+2010,Bottle,Home,2,150
